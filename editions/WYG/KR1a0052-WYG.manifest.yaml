@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR1a0052/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR1a0052/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 周易卦爻經傳訓解
+  date: '2015-08-24 21:55:33.974515'
+  source:
+    repository: kanripo
+    path: KR1a0052
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR1a0052_000-WYG.yaml, hash: 'sha256:f6e6ecb3a2d3c991057fc05e1284f148264b5c76757d71f3d2f520177ad59f57'}
+  - {seq: 1, filename: KR1a0052_001-WYG.yaml, hash: 'sha256:520d1b80c89fc34f2f4a1005c3115e99d97c16692c34bf5fbe1cde45bd9c2289'}
+  - {seq: 2, filename: KR1a0052_002-WYG.yaml, hash: 'sha256:10299d27dd13e605832aa3ccd4b733b386f2082a16368990f12fda4357b0ecca'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1a0052_000-WYG.markers.yaml, hash: 'sha256:5b3749499e47ad7ab493133f3195f8e7e7fd6d2a5418202c3ed2d6a67b05f229'}
+  - {seq: 1, role: markers, filename: assets/KR1a0052_001-WYG.markers.yaml, hash: 'sha256:62cfe1f2452c5b5fbebcc5bb955d8f922e18d2d72b9bb81be1aea26c8116e234'}
+  - {seq: 2, role: markers, filename: assets/KR1a0052_002-WYG.markers.yaml, hash: 'sha256:879ca76a260d91740f1e6de1d2d03c4f9126572d29bab2a9d88cab28f132635c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1a0052_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 756
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR1a0052_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 20862
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1a0052_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 24627
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:df551b1f07f631f504053bc93b57ae43e34137bc8909fa1bb3a7c3b607ee83d6
